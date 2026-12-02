@@ -257,3 +257,25 @@ test('daily reward and quests can be claimed', async ({ page }) => {
   expect(r.daily).toBe(true);
   expect(r.gained).toBeGreaterThan(0);
 });
+
+test('tutorial can be completed with real clicks', async ({ page }) => {
+  await boot(page);
+  await page.waitForTimeout(1500);
+  const step = () => page.evaluate(() => (window as any).__app.logic.state.tutorial.step);
+  await clickGame(page, 530, 866); // "Got it"
+  await expect.poll(step).toBe(1);
+  await clickGame(page, 360, 1090); // coin
+  await expect.poll(step).toBe(2);
+  await clickGame(page, 602, 1090); // merge
+  await expect.poll(step).toBe(3);
+  await page.evaluate(() => ((window as any).__app.logic.state.money += 300));
+  await page.waitForTimeout(400);
+  await clickGame(page, 125, 1090); // platform
+  await expect.poll(step).toBe(4);
+  await clickGame(page, 360, 1220); // factory
+  await expect.poll(step).toBe(5);
+  await clickGame(page, 628, 1106); // done (leave factory)
+  await clickGame(page, 530, 866); // final "Got it"
+  await expect.poll(() => page.evaluate(() => (window as any).__app.logic.state.tutorial.done)).toBe(true);
+  expect(pageErrors(page)).toEqual([]);
+});

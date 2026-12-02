@@ -18,7 +18,7 @@ const U = (id: string, cat: UpgradeCategory, icon: string, max: number, baseCost
 /** 34 upgrades distributed across the 24 levels. */
 export const UPGRADES: UpgradeDef[] = [
   // income per hit (additive %)
-  U('hit1', 'income', 'cash', 20, 150, 1.75, 1, 0.25),
+  U('hit1', 'income', 'cash', 20, 60, 1.8, 1, 0.25),
   U('hit2', 'income', 'cash', 15, 2.5e5, 1.7, 6, 0.5),
   U('hit3', 'income', 'cash', 12, 4e9, 1.8, 12, 1.0),
   U('hit4', 'income', 'cash', 10, 2e14, 1.9, 19, 2.0),

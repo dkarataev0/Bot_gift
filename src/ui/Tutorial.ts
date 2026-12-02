@@ -57,7 +57,7 @@ export class Tutorial {
     app.logic.state.tutorial.step = this.stepIdx;
     this.box.setVisible(true);
     this.next.setVisible(st.waitFor === null);
-    this.box.y = st.target && st.target.y > 900 ? 820 : 600;
+    this.box.y = 820;
     this.updateText();
     this.scene.tweens.killTweensOf(this.arrow);
     if (st.target) {
