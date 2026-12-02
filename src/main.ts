@@ -4,6 +4,7 @@ import { app } from './core/App';
 import { BootScene } from './scenes/BootScene';
 import { GameScene } from './scenes/GameScene';
 import { UIScene } from './scenes/UIScene';
+import { DesktopPanels } from './ui/DesktopPanels';
 
 async function waitFonts(): Promise<void> {
   try {
@@ -58,6 +59,7 @@ async function start(): Promise<void> {
   window.addEventListener('orientationchange', () => setTimeout(refit, 200));
   const parent = document.getElementById('game');
   if (parent && 'ResizeObserver' in window) new ResizeObserver(refit).observe(parent);
+  new DesktopPanels(() => game.canvas);
   // block page scroll / pull-to-refresh / pinch zoom
   document.addEventListener('touchmove', (e) => e.preventDefault(), { passive: false });
   document.addEventListener('gesturestart', (e) => e.preventDefault());

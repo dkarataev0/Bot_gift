@@ -234,14 +234,14 @@ export class GameScene extends Phaser.Scene {
     this.conveyor?.setTint(skin.frame);
   }
 
-  private async changeLocation(loc: number): Promise<void> {
+  private async changeLocation(loc: number, celebrate = true): Promise<void> {
     const cam = this.cameras.main;
     cam.fadeOut(250, 0, 0, 0);
     await Promise.all([ensureLocation(this, loc), new Promise((r) => this.time.delayedCall(260, r))]);
     this.buildScenery();
     this.rebuildPlatforms();
     cam.fadeIn(400, 0, 0, 0);
-    this.celebrate();
+    if (celebrate) this.celebrate();
   }
 
   // ===================================================================== fx
@@ -258,7 +258,7 @@ export class GameScene extends Phaser.Scene {
       frame: 'fx_px', lifespan: 320, scale: { start: 3, end: 0 }, alpha: { start: 0.8, end: 0 }, blendMode: 'ADD', emitting: false,
     }).setDepth(DEPTH.coin - 0.5);
     this.confetti = this.add.particles(0, 0, 'main', {
-      frame: 'fx_confetti', lifespan: 2600, speedY: { min: 60, max: 260 }, speedX: { min: -160, max: 160 },
+      frame: 'fx_confetti', lifespan: 3200, speedY: { min: 80, max: 220 }, speedX: { min: -60, max: 60 },
       rotate: { min: 0, max: 360 }, scale: 2.5, gravityY: 160,
       tint: [0xffcc33, 0x3ccf6e, 0x33b6ff, 0xff3dd8, 0xffffff, 0xe8333f], emitting: false,
     }).setDepth(DEPTH.popup);
@@ -288,7 +288,8 @@ export class GameScene extends Phaser.Scene {
   }
 
   private celebrate(): void {
-    this.confetti.explode(Math.round(80 * this.fxScale()), GAME_W / 2, FIELD.top + 10);
+    const n = Math.round(70 * this.fxScale());
+    for (let i = 0; i < n; i++) this.confetti.emitParticleAt(FIELD.left + Math.random() * (FIELD.right - FIELD.left), FIELD.top - 20 - Math.random() * 60, 1);
     this.cameras.main.shake(260, 0.006);
   }
 
@@ -312,7 +313,7 @@ export class GameScene extends Phaser.Scene {
       this.queue.push(c.id);
     }
     this.rebuildPlatforms();
-    if (this.gen && !this.gen.texture.key.endsWith(String(app.logic.state.location))) void this.changeLocation(app.logic.state.location);
+    if (this.gen && this.gen.texture.key !== `loc${app.logic.state.location}`) void this.changeLocation(app.logic.state.location, false);
   }
 
   private makeCoinView(c: CoinData, virtual = false): CoinView {

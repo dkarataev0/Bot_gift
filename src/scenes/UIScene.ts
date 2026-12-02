@@ -38,6 +38,7 @@ export class UIScene extends Phaser.Scene {
   private modalQueue: (() => Modal)[] = [];
   tutorial!: Tutorial;
   private pauseOverlay!: Phaser.GameObjects.Container;
+  private levelAgg: { level: number; money: number; gems: number; unlocks: string[]; location: boolean } | null = null;
 
   constructor() {
     super('UI');
@@ -57,7 +58,22 @@ export class UIScene extends Phaser.Scene {
     const offs = [
       logic.on('levelUp', (e: { level: number; money: number; gems: number; unlocks: string[]; location: boolean }) => {
         app.audio.play('levelup');
-        this.queueModal(() => M.levelUpModal(this, e));
+        // several level-ups in a row are shown as one popup
+        if (this.levelAgg) {
+          const a = this.levelAgg;
+          a.level = e.level;
+          a.money += e.money;
+          a.gems += e.gems;
+          a.unlocks.push(...e.unlocks);
+          a.location = a.location || e.location;
+          return;
+        }
+        this.levelAgg = { ...e, unlocks: [...e.unlocks] };
+        this.time.delayedCall(250, () => this.queueModal(() => {
+          const agg = this.levelAgg!;
+          this.levelAgg = null;
+          return M.levelUpModal(this, agg);
+        }));
       }),
       logic.on('achievement', (id: string) => {
         this.toast(t('toast.achievement', { name: t(`ach.${id}`) }), 'ic_trophy');
@@ -88,6 +104,21 @@ export class UIScene extends Phaser.Scene {
 
     // first input unlocks audio
     this.input.once('pointerdown', () => app.audio.unlock());
+    // desktop keyboard shortcuts
+    this.input.keyboard?.on('keydown', (ev: KeyboardEvent) => {
+      app.audio.unlock();
+      if (ev.key === 'Escape') {
+        if (this.modal?.active && this.modal.closable) this.modal.close();
+        else if (this.editRow.visible) this.toggleEdit(false);
+        return;
+      }
+      if (this.modal?.active) return;
+      const k = ev.key.toLowerCase();
+      if (k === 'c' || k === 'с') this.doBuyCoin();
+      else if (k === 'p' || k === 'з') this.doBuyPlatform();
+      else if (k === 'm' || k === 'ь') this.doMerge();
+      else if (k === 'f' || k === 'а') this.toggleEdit();
+    });
 
     // start-of-session popups
     if (app.offlineResult) {

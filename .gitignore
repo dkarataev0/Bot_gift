@@ -7,3 +7,5 @@ playwright-report
 *.log
 .vercel
 dist-e2e
+store/screens-tmp
+dist-e2e-yandex

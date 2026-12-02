@@ -2,7 +2,7 @@ import Phaser from 'phaser';
 import { BALANCE } from '../config/balance';
 import { COIN_TIERS } from '../config/coins';
 import { PX } from '../config/layout';
-import { LEVELS, MAX_LEVEL } from '../config/levels';
+import { MAX_LEVEL } from '../config/levels';
 import { LOCATIONS } from '../config/locations';
 import { ACHIEVEMENTS, DAILY_REWARDS, QUEST_POOL, SKINS } from '../config/retention';
 import { GEM_OFFERS, PRODUCTS } from '../config/shop';
@@ -653,33 +653,31 @@ export function leaderboardModal(scene: Scene): Modal {
 
 // ------------------------------------------------------------------ popups
 export function levelUpModal(scene: Scene, e: { level: number; money: number; gems: number; unlocks: string[]; location: boolean }): Modal {
-  const m = new Modal(scene, t('lvl.title', { n: e.level }), 620, 680);
+  const m = new Modal(scene, t('lvl.title', { n: e.level }), 620, 760);
   const W = m.w;
-  m.inner.add(iconImg(scene, W / 2, 90, 'ic_star', 8));
-  m.inner.add(txt(scene, W / 2, 180, t('lvl.reward'), 22, { color: COLORS.dim }));
-  m.inner.add(txt(scene, W / 2, 222, `+${fmtMoney(e.money)}   +${e.gems}`, 32, { color: COLORS.money }));
-  m.inner.add(iconImg(scene, W / 2 + 140, 222, 'ic_gem', 3));
-  let y = 280;
-  const unl = LEVELS[e.level - 2]?.unlocks ?? [];
-  for (const u of unl.length ? unl : e.unlocks) {
+  m.inner.add(iconImg(scene, W / 2, 80, 'ic_star', 8));
+  m.inner.add(txt(scene, W / 2, 160, t('lvl.reward'), 22, { color: COLORS.dim }));
+  m.inner.add(txt(scene, W / 2 - 16, 200, `+${fmtMoney(e.money)}   +${e.gems}`, 32, { color: COLORS.money }));
+  m.inner.add(iconImg(scene, W / 2 + 150, 200, 'ic_gem', 3));
+  let y = 252;
+  for (const u of [...new Set(e.unlocks)].slice(0, 4)) {
     m.inner.add(txt(scene, W / 2, y, '★ ' + t(u), 19, { color: COLORS.gold, wrap: W - 60 }));
-    y += 34;
+    y += 30;
   }
   if (e.location) {
-    m.inner.add(txt(scene, W / 2, y + 10, t('lvl.newLocation'), 20, { color: COLORS.gem, wrap: W - 60 }));
+    m.inner.add(txt(scene, W / 2, 400, t('lvl.newLocation'), 18, { color: COLORS.gem, wrap: W - 60 }));
+    m.inner.add(new PixelButton(scene, W / 2, 470, 400, 64, { color: 'yellow', icon: 'ic_map', label: t('loc.go'), size: 20, iconScale: 3, onClick: () => scene.openModal(() => locationsModal(scene)) }));
+  } else if (e.level >= MAX_LEVEL) {
+    m.inner.add(txt(scene, W / 2, 420, t('lvl.max'), 18, { color: COLORS.gold, wrap: W - 60 }));
   }
-  if (e.level >= MAX_LEVEL) m.inner.add(txt(scene, W / 2, y + 50, t('lvl.max'), 18, { color: COLORS.gold, wrap: W - 60 }));
-  m.inner.add(new PixelButton(scene, W / 2 - 140, 520, 240, 80, { color: 'green', label: t('common.great'), size: 24, onClick: () => m.close() }));
-  m.inner.add(new PixelButton(scene, W / 2 + 140, 520, 240, 80, {
+  m.inner.add(new PixelButton(scene, W / 2 - 140, 590, 240, 80, { color: 'green', label: t('common.great'), size: 24, onClick: () => m.close() }));
+  m.inner.add(new PixelButton(scene, W / 2 + 140, 590, 240, 80, {
     color: 'blue', icon: 'ic_tv', label: t('lvl.x2'), size: 20, iconScale: 2.5, onClick: () => void watchAd(scene, 'level_x2', () => {
       app.logic.grantMoney(e.money);
       scene.toast(`+${fmtMoney(e.money)}`, 'ic_cash');
       m.close();
     }),
   }));
-  if (e.location) {
-    m.inner.add(new PixelButton(scene, W / 2, 440, 400, 64, { color: 'yellow', icon: 'ic_map', label: t('loc.go'), size: 20, iconScale: 3, onClick: () => scene.openModal(() => locationsModal(scene)) }));
-  }
   return m;
 }
 

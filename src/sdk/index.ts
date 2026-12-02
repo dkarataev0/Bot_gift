@@ -29,7 +29,7 @@ function loadScript(src: string, timeoutMs: number): Promise<void> {
  */
 export async function createSDK(): Promise<PlatformSDK> {
   const params = new URLSearchParams(location.search);
-  if (IS_YANDEX_BUILD) {
+  if (import.meta.env.MODE === 'yandex') {
     try {
       if (!window.YaGames) await loadScript('/sdk.js', 8000);
       const sdk = new YandexSDK();
@@ -45,10 +45,14 @@ export async function createSDK(): Promise<PlatformSDK> {
     console.warn('[sdk] simulated SDK failure');
     return new NullSDK();
   }
-  const { MockSDK } = await import('./MockSDK');
-  const sdk = new MockSDK();
-  await sdk.init();
-  return sdk;
+  if (import.meta.env.MODE !== 'yandex') {
+    // statically removed from the Yandex build
+    const { MockSDK } = await import('./MockSDK');
+    const sdk = new MockSDK();
+    await sdk.init();
+    return sdk;
+  }
+  return new NullSDK();
 }
 
 export type { PlatformSDK } from './types';
