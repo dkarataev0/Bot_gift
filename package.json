@@ -1,0 +1,31 @@
+{
+  "name": "coin-factory-idle-bounce",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Coin Factory: Idle Bounce — physics idle game for Yandex Games",
+  "scripts": {
+    "dev": "vite",
+    "assets": "python3 scripts/gen_assets.py",
+    "build": "tsc --noEmit && vite build --mode web",
+    "build:yandex": "tsc --noEmit && vite build --mode yandex --outDir dist-yandex && node scripts/pack-yandex.mjs",
+    "preview": "vite preview --port 4173",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "playwright test --trace off",
+    "simulate": "vite-node scripts/simulate-economy.ts"
+  },
+  "dependencies": {
+    "phaser": "3.90.0"
+  },
+  "devDependencies": {
+    "@fontsource/pixelify-sans": "^5.3.0",
+    "@playwright/test": "1.63.0",
+    "matter-js": "^0.20.0",
+    "@types/matter-js": "^0.19.8",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "vite-node": "^2.1.8",
+    "vitest": "^2.1.8"
+  }
+}
