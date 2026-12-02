@@ -51,9 +51,9 @@ export const BALANCE = {
 
   prestigeUnlockLevel: 15,
   /** prestige points = floor((runEarned / prestigeDivisor) ^ prestigeExponent) */
-  prestigeDivisor: 1e9,
-  prestigeExponent: 0.35,
-  prestigeBonusPerPoint: 0.1,
+  prestigeDivisor: 1e12,
+  prestigeExponent: 0.3,
+  prestigeBonusPerPoint: 0.05,
 
   eventMinIntervalMs: 6 * 60_000,
   eventMaxIntervalMs: 10 * 60_000,

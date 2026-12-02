@@ -349,9 +349,9 @@ export function collectionModal(scene: Scene): Modal {
     const x = 16 + col * cw, y = 56 + row * 168;
     const known = disc.includes(i);
     m.inner.add(rowBg(scene, x + 4, y, cw - 8, 160));
-    const img = scene.add.image(x + cw / 2, y + 52, 'main', `coin_${i}`).setScale(3.5);
+    const img = scene.add.image(x + cw / 2, y + 52, 'main', `coin_${i}`).setScale(1.75);
     if (!known) img.setTintFill(0x1a2030);
-    else scene.tweens.add({ targets: img, scaleX: 0.3, duration: 900 + i * 40, yoyo: true, repeat: -1, ease: 'Sine.inOut' });
+    else scene.tweens.add({ targets: img, scaleX: 0.15, duration: 900 + i * 40, yoyo: true, repeat: -1, ease: 'Sine.inOut' });
     m.inner.add(img);
     const nm = txt(scene, x + cw / 2, y + 108, known ? t(`coin.${i}`) : '???', 18, { color: known ? COLORS.text : COLORS.dim });
     fitText(nm, cw - 20);

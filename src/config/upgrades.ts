@@ -18,14 +18,14 @@ const U = (id: string, cat: UpgradeCategory, icon: string, max: number, baseCost
 /** 34 upgrades distributed across the 24 levels. */
 export const UPGRADES: UpgradeDef[] = [
   // income per hit (additive %)
-  U('hit1', 'income', 'cash', 20, 150, 1.55, 1, 0.25),
+  U('hit1', 'income', 'cash', 20, 150, 1.75, 1, 0.25),
   U('hit2', 'income', 'cash', 15, 2.5e5, 1.7, 6, 0.5),
   U('hit3', 'income', 'cash', 12, 4e9, 1.8, 12, 1.0),
   U('hit4', 'income', 'cash', 10, 2e14, 1.9, 19, 2.0),
   // global multipliers (multiplicative)
-  U('mult1', 'income', 'star', 8, 5_000, 3.2, 4, 1.5),
-  U('mult2', 'income', 'star', 6, 3e8, 4, 10, 2),
-  U('mult3', 'income', 'star', 5, 5e13, 5, 18, 3),
+  U('mult1', 'income', 'star', 8, 8_000, 4.5, 4, 1.3),
+  U('mult2', 'income', 'star', 6, 1e9, 6, 10, 1.6),
+  U('mult3', 'income', 'star', 5, 1e15, 8, 18, 2),
   // physics
   U('bounce', 'physics', 'arrow_up', 10, 400, 1.9, 2, 0.035),
   U('maxcoins1', 'physics', 'coinplus', 12, 300, 2.1, 1, 2),

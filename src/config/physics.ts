@@ -6,6 +6,7 @@ export const PHYS = {
   coinRadius: 19,
   coinRestitution: 0.35,
   coinFriction: 0.02,
+  coinFrictionStatic: 0.5,
   coinFrictionAir: 0.004,
   coinDensity: 0.002,
   /** Max speed (px per step). */
@@ -39,3 +40,14 @@ export const CAT = {
 
 /** Hard limit of simultaneously simulated coins (safety for low-end devices). */
 export const HARD_COIN_LIMIT = 60;
+
+// Dev/test builds only: ?phys=coinRadius:16,maxSpeed:20 overrides tuning at startup.
+if (import.meta.env.MODE !== 'yandex' && typeof location !== 'undefined') {
+  const p = new URLSearchParams(location.search).get('phys');
+  if (p) {
+    for (const kv of p.split(',')) {
+      const [k, v] = kv.split(':');
+      if (k in PHYS) (PHYS as Record<string, number>)[k] = Number(v);
+    }
+  }
+}

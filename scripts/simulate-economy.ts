@@ -99,13 +99,13 @@ function gain(l: GameLogic, a: Action, base: number): number {
 
 interface Milestone { t: number; what: string }
 
-export function runSim(opts: { maxSeconds: number; prestigeRuns: number; verbose?: boolean }) {
+export function runSim(opts: { maxSeconds: number; prestigeRuns: number; verbose?: boolean; human?: boolean }) {
   const logic = new GameLogic(createInitialState(0), { now: () => 0, rng: Math.random });
   logic.state.tutorial.done = true;
   const ms: Milestone[] = [];
   const mark = (t: number, what: string) => ms.push({ t, what });
-  let firstPurchase = -1, firstMerge = -1;
-  logic.on('levelUp', (e: { level: number }) => mark(tNow, `level ${e.level}`));
+  let firstPurchase = -1, firstMerge = -1, firstUpgrade = -1;
+  logic.on('levelUp', (e: { level: number }) => mark(tNow, `level ${e.level}  (ips ${fmtMoney(expectedIps(logic.state))}, coins ${logic.state.coins.length}, top tier ${Math.max(...logic.state.coins.map((c) => c.tier))}, plats ${logic.state.platforms.length})`));
   logic.on('relocated', (loc: number) => mark(tNow, `location ${loc + 1}`));
   logic.on('prestige', (g: number) => mark(tNow, `PRESTIGE +${g}`));
   let tNow = 0;
@@ -116,7 +116,10 @@ export function runSim(opts: { maxSeconds: number; prestigeRuns: number; verbose
   while (tNow < opts.maxSeconds) {
     const s = logic.state;
     // merging (bot always merges)
-    while (logic.mergeAll() > 0) if (firstMerge < 0) { firstMerge = tNow; mark(tNow, 'first merge'); }
+    // both bots fill the hopper with coins and merge when it is full (keeps hits high)
+    if (s.coins.length >= logic.maxCoins || (opts.human ? false : s.coins.length >= logic.maxCoins - 1)) {
+      while (logic.mergeAll() > 0) if (firstMerge < 0) { firstMerge = tNow; mark(tNow, 'first merge'); }
+    }
     if (logic.canRelocate) logic.relocate();
     if (s.level >= MAX_LEVEL && logic.canPrestige) {
       if (runs >= opts.prestigeRuns) break;
@@ -127,7 +130,7 @@ export function runSim(opts: { maxSeconds: number; prestigeRuns: number; verbose
     }
     decisionTimer -= 1;
     if (decisionTimer <= 0) {
-      decisionTimer = 2;
+      decisionTimer = opts.human ? 6 : 2;
       const base = Math.max(1e-9, expectedIps(s));
       let best: Action | null = null, bestScore = Infinity;
       for (const a of candidates(logic)) {
@@ -141,6 +144,7 @@ export function runSim(opts: { maxSeconds: number; prestigeRuns: number; verbose
         if (best.apply(logic)) {
           purchases[best.label] = (purchases[best.label] ?? 0) + 1;
           if (firstPurchase < 0) { firstPurchase = tNow; mark(tNow, `first purchase (${best.label})`); }
+          if (firstUpgrade < 0 && best.kind === 'upgrade') { firstUpgrade = tNow; mark(tNow, `first upgrade (${best.label})`); }
           longestWait = Math.max(longestWait, tNow - waitStart);
           waitStart = tNow;
           decisionTimer = 0;
@@ -152,23 +156,24 @@ export function runSim(opts: { maxSeconds: number; prestigeRuns: number; verbose
     logic.tick(1000);
     tNow += 1;
   }
-  return { ms, firstPurchase, firstMerge, longestWait, purchases, end: logic.state, tEnd: tNow };
+  return { ms, firstPurchase, firstUpgrade, firstMerge, longestWait, purchases, end: logic.state, tEnd: tNow };
 }
 
 const fmtT = (s: number) => `${Math.floor(s / 3600)}h${String(Math.floor((s % 3600) / 60)).padStart(2, '0')}m${String(Math.floor(s % 60)).padStart(2, '0')}s`;
 
-if (process.argv[1]?.includes('simulate-economy')) {
-  const res = runSim({ maxSeconds: 60 * 60 * 30, prestigeRuns: 1 });
-  if (process.argv.includes('--json')) {
-    console.log(JSON.stringify(res.ms));
-  } else {
-    console.log('=== Coin Factory economy simulation (greedy bot, active play, no ads/IAP) ===');
+if (!process.env.VITEST && !process.env.NO_SIM_MAIN) {
+  const json = process.argv.includes('--json');
+  const out: Record<string, unknown> = {};
+  for (const human of [false, true]) {
+    const res = runSim({ maxSeconds: 60 * 60 * 40, prestigeRuns: 1, human });
+    out[human ? 'human' : 'optimal'] = res.ms;
+    if (json) continue;
+    console.log(`\n=== ${human ? 'HUMAN-LIKE bot (decides every 6s, merges when the hopper is full)' : 'FAST bot (decides every 2s)'} — active play, no ads/IAP ===`);
     for (const m of res.ms) console.log(fmtT(m.t).padStart(10), ' ', m.what);
-    console.log('---');
-    console.log('first purchase at', res.firstPurchase, 's; first merge at', res.firstMerge, 's');
+    console.log('first purchase', res.firstPurchase, 's | first upgrade', res.firstUpgrade, 's | first merge', res.firstMerge, 's');
     console.log('longest gap between purchases:', fmtT(res.longestWait));
-    console.log('end level', res.end.level, 'prestige', res.end.prestige, 'lifetime', fmtMoney(res.end.lifetimeEarned), 'time', fmtT(res.tEnd));
-    console.log('purchases:', JSON.stringify(res.purchases));
-    console.log('targets: first upgrade 10–20s, first merge 60–120s, first level 180–300s; base start money', BALANCE.startMoney);
+    console.log('end level', res.end.level, 'prestige', JSON.stringify(res.end.prestige), 'lifetime', fmtMoney(res.end.lifetimeEarned), 'time', fmtT(res.tEnd));
   }
+  if (json) console.log(JSON.stringify(out));
+  else console.log('\ntargets: first upgrade 10–20s, first merge 60–120s, first level 180–300s, run: several hours; start money', BALANCE.startMoney);
 }

@@ -1437,7 +1437,8 @@ def main():
     main_atlas = Atlas("main", 1024)
     for i in range(len(COIN_TIERS)):
         c = coin_sprite(i)
-        main_atlas.add(f"coin_{i}", c)
+        # coins are physics images: stored pre-scaled (2x) so the Matter body is not scaled
+        main_atlas.add(f"coin_{i}", c.scaled(2))
         main_atlas.add(f"coin_{i}_s", coin_icon_small(i))
     for i in range(len(PLATFORMS)):
         main_atlas.add(f"plat_{i}", platform_sprite(i))

@@ -11,8 +11,11 @@ export interface LevelDef {
 }
 
 export const MAX_LEVEL = 24;
-export const LEVEL_TARGET_BASE = 1200;
-export const LEVEL_TARGET_GROWTH = 3.05;
+/**
+ * Money to earn on each level. Fitted by scripts/fit-levels.ts so the optimal bot
+ * spends ~4 min on level 1 ramping to ~20 min on level 23 (≈4.7 h per first run).
+ */
+export const LEVEL_TARGETS = [3.4e3, 8.4e4, 1.7e5, 1.1e6, 4.6e7, 5.6e8, 7.8e9, 1.0e10, 3.9e10, 3.8e12, 3.2e13, 5.9e14, 8.9e14, 1.4e15, 1.5e15, 2.3e15, 2.4e15, 5.2e15, 1.4e16, 1.6e16, 2.0e17, 6.6e17, 1.1e18, 2.5e18];
 
 const UNLOCKS: Record<number, string[]> = {
   2: ['unlock.spring', 'unlock.upgrades'],
@@ -36,7 +39,7 @@ const UNLOCKS: Record<number, string[]> = {
 
 export const LEVELS: LevelDef[] = Array.from({ length: MAX_LEVEL }, (_, i) => {
   const level = i + 1;
-  const target = Math.round(LEVEL_TARGET_BASE * Math.pow(LEVEL_TARGET_GROWTH, i));
+  const target = LEVEL_TARGETS[i];
   return {
     level,
     target,

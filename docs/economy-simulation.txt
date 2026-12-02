@@ -1,0 +1,140 @@
+
+=== FAST bot (decides every 2s) — active play, no ads/IAP ===
+  0h00m00s   first purchase (coin)
+  0h01m33s   first merge
+  0h02m19s   first upgrade (hit1)
+  0h04m01s   level 2  (ips $54, coins 4, top tier 3, plats 2)
+  0h08m44s   level 3  (ips $376, coins 2, top tier 4, plats 3)
+  0h14m13s   level 4  (ips $552, coins 2, top tier 4, plats 3)
+  0h14m14s   location 2
+  0h20m36s   level 5  (ips $3.44K, coins 2, top tier 4, plats 3)
+  0h27m32s   level 6  (ips $297K, coins 10, top tier 7, plats 12)
+  0h34m59s   level 7  (ips $1.25M, coins 29, top tier 7, plats 13)
+  0h35m00s   location 3
+  0h42m55s   level 8  (ips $11.8M, coins 16, top tier 8, plats 13)
+  0h52m16s   level 9  (ips $12.4M, coins 22, top tier 8, plats 13)
+  1h03m28s   level 10  (ips $41.5M, coins 27, top tier 8, plats 13)
+  1h03m29s   location 4
+  1h35m16s   level 11  (ips $2.01B, coins 18, top tier 9, plats 13)
+  2h23m24s   level 12  (ips $9.25B, coins 29, top tier 9, plats 13)
+  2h54m35s   level 13  (ips $229B, coins 17, top tier 12, plats 13)
+  2h54m36s   location 5
+  3h21m09s   level 14  (ips $394B, coins 25, top tier 12, plats 13)
+  3h49m33s   level 15  (ips $565B, coins 29, top tier 12, plats 13)
+  4h18m37s   level 16  (ips $593B, coins 33, top tier 12, plats 13)
+  4h18m38s   location 6
+  4h47m22s   level 17  (ips $916B, coins 35, top tier 12, plats 13)
+  5h16m12s   level 18  (ips $955B, coins 38, top tier 12, plats 13)
+  5h46m33s   level 19  (ips $1.96T, coins 40, top tier 12, plats 13)
+  5h46m34s   location 7
+  6h14m24s   level 20  (ips $29.8T, coins 8, top tier 14, plats 13)
+  6h17m33s   level 21  (ips $57.4T, coins 11, top tier 14, plats 13)
+  6h52m38s   level 22  (ips $126T, coins 19, top tier 14, plats 13)
+  6h52m39s   location 8
+  7h28m51s   level 23  (ips $204T, coins 31, top tier 14, plats 13)
+  7h59m32s   level 24  (ips $407T, coins 36, top tier 14, plats 13)
+  7h59m33s   PRESTIGE +69
+  8h00m29s   level 2  (ips $205, coins 5, top tier 3, plats 2)
+  8h01m35s   level 3  (ips $1.67K, coins 2, top tier 4, plats 3)
+  8h02m50s   level 4  (ips $2.46K, coins 2, top tier 4, plats 3)
+  8h02m51s   location 2
+  8h04m18s   level 5  (ips $15.3K, coins 2, top tier 4, plats 3)
+  8h06m15s   level 6  (ips $1.19M, coins 3, top tier 7, plats 11)
+  8h08m06s   level 7  (ips $7.20M, coins 28, top tier 7, plats 13)
+  8h08m07s   location 3
+  8h09m39s   level 8  (ips $52.5M, coins 16, top tier 8, plats 13)
+  8h11m46s   level 9  (ips $55.1M, coins 22, top tier 8, plats 13)
+  8h14m26s   level 10  (ips $185M, coins 27, top tier 8, plats 13)
+  8h14m27s   location 4
+  8h21m35s   level 11  (ips $8.95B, coins 18, top tier 9, plats 13)
+  8h32m34s   level 12  (ips $41.2B, coins 29, top tier 9, plats 13)
+  8h39m43s   level 13  (ips $1.02T, coins 17, top tier 12, plats 13)
+  8h39m44s   location 5
+  8h45m42s   level 14  (ips $1.75T, coins 25, top tier 12, plats 13)
+  8h52m07s   level 15  (ips $2.51T, coins 29, top tier 12, plats 13)
+  8h58m38s   level 16  (ips $2.64T, coins 33, top tier 12, plats 13)
+  8h58m39s   location 6
+  9h05m06s   level 17  (ips $4.07T, coins 35, top tier 12, plats 13)
+  9h11m35s   level 18  (ips $4.25T, coins 38, top tier 12, plats 13)
+  9h18m24s   level 19  (ips $8.73T, coins 40, top tier 12, plats 13)
+  9h18m25s   location 7
+  9h24m42s   level 20  (ips $132T, coins 8, top tier 14, plats 13)
+  9h25m25s   level 21  (ips $255T, coins 11, top tier 14, plats 13)
+  9h33m19s   level 22  (ips $537T, coins 19, top tier 14, plats 13)
+  9h33m20s   location 8
+  9h41m27s   level 23  (ips $907T, coins 31, top tier 14, plats 13)
+  9h48m21s   level 24  (ips $1.81Qa, coins 36, top tier 14, plats 13)
+first purchase 0 s | first upgrade 139 s | first merge 93 s
+longest gap between purchases: 0h24m47s
+end level 24 prestige {"count":1,"points":69} lifetime $2.73Qi time 9h48m22s
+
+=== HUMAN-LIKE bot (decides every 6s, merges when the hopper is full) — active play, no ads/IAP ===
+  0h00m00s   first purchase (coin)
+  0h02m06s   first merge
+  0h02m18s   first upgrade (hit1)
+  0h03m38s   level 2  (ips $54, coins 4, top tier 3, plats 2)
+  0h08m21s   level 3  (ips $541, coins 3, top tier 4, plats 4)
+  0h12m15s   level 4  (ips $789, coins 3, top tier 4, plats 4)
+  0h12m16s   location 2
+  0h16m45s   level 5  (ips $4.90K, coins 3, top tier 4, plats 4)
+  0h26m13s   level 6  (ips $126K, coins 20, top tier 6, plats 11)
+  0h32m32s   level 7  (ips $4.98M, coins 5, top tier 8, plats 13)
+  0h32m33s   location 3
+  0h41m18s   level 8  (ips $11.1M, coins 25, top tier 8, plats 13)
+  0h51m00s   level 9  (ips $12.0M, coins 31, top tier 8, plats 13)
+  0h54m40s   level 10  (ips $134M, coins 4, top tier 9, plats 13)
+  0h54m41s   location 4
+  1h14m36s   level 11  (ips $2.90B, coins 24, top tier 9, plats 13)
+  1h27m56s   level 12  (ips $104B, coins 7, top tier 12, plats 13)
+  1h56m51s   level 13  (ips $261B, coins 23, top tier 12, plats 13)
+  1h56m52s   location 5
+  2h21m41s   level 14  (ips $417B, coins 31, top tier 12, plats 13)
+  2h48m27s   level 15  (ips $601B, coins 35, top tier 12, plats 13)
+  3h15m32s   level 16  (ips $636B, coins 39, top tier 12, plats 13)
+  3h15m33s   location 6
+  3h42m22s   level 17  (ips $982B, coins 41, top tier 12, plats 13)
+  4h07m01s   level 18  (ips $5.27T, coins 9, top tier 14, plats 13)
+  4h12m42s   level 19  (ips $10.4T, coins 10, top tier 14, plats 13)
+  4h12m43s   location 7
+  4h15m50s   level 20  (ips $56.5T, coins 12, top tier 14, plats 13)
+  4h19m12s   level 21  (ips $53.8T, coins 17, top tier 14, plats 13)
+  4h56m33s   level 22  (ips $63.9T, coins 27, top tier 14, plats 13)
+  4h56m34s   location 8
+  5h33m31s   level 23  (ips $203T, coins 37, top tier 14, plats 13)
+  6h04m09s   level 24  (ips $409T, coins 42, top tier 14, plats 13)
+  6h04m10s   PRESTIGE +69
+  6h05m02s   level 2  (ips $175, coins 7, top tier 3, plats 2)
+  6h06m11s   level 3  (ips $2.41K, coins 3, top tier 4, plats 4)
+  6h07m05s   level 4  (ips $3.51K, coins 3, top tier 4, plats 4)
+  6h07m06s   location 2
+  6h08m10s   level 5  (ips $21.8K, coins 3, top tier 4, plats 4)
+  6h10m47s   level 6  (ips $562K, coins 20, top tier 6, plats 11)
+  6h12m20s   level 7  (ips $15.2M, coins 4, top tier 8, plats 12)
+  6h12m21s   location 3
+  6h14m27s   level 8  (ips $49.5M, coins 25, top tier 8, plats 13)
+  6h16m39s   level 9  (ips $52.5M, coins 31, top tier 8, plats 13)
+  6h17m46s   level 10  (ips $593M, coins 4, top tier 9, plats 13)
+  6h17m47s   location 4
+  6h22m22s   level 11  (ips $12.9B, coins 24, top tier 9, plats 13)
+  6h25m01s   level 12  (ips $466B, coins 5, top tier 12, plats 13)
+  6h31m33s   level 13  (ips $1.15T, coins 22, top tier 12, plats 13)
+  6h31m34s   location 5
+  6h37m07s   level 14  (ips $1.84T, coins 29, top tier 12, plats 13)
+  6h43m10s   level 15  (ips $2.67T, coins 34, top tier 12, plats 13)
+  6h49m15s   level 16  (ips $2.83T, coins 38, top tier 12, plats 13)
+  6h49m16s   location 6
+  6h55m17s   level 17  (ips $4.36T, coins 40, top tier 12, plats 13)
+  7h01m20s   level 18  (ips $4.57T, coins 43, top tier 12, plats 13)
+  7h02m59s   level 19  (ips $58.9T, coins 5, top tier 14, plats 13)
+  7h03m00s   location 7
+  7h03m39s   level 20  (ips $328T, coins 5, top tier 14, plats 13)
+  7h04m12s   level 21  (ips $328T, coins 5, top tier 14, plats 13)
+  7h07m19s   level 22  (ips $760T, coins 5, top tier 14, plats 13)
+  7h07m20s   location 8
+  7h10m56s   level 23  (ips $2.46Qa, coins 5, top tier 14, plats 13)
+  7h16m00s   level 24  (ips $2.46Qa, coins 5, top tier 14, plats 13)
+first purchase 0 s | first upgrade 138 s | first merge 126 s
+longest gap between purchases: 0h23m01s
+end level 24 prestige {"count":1,"points":69} lifetime $2.73Qi time 7h16m01s
+
+targets: first upgrade 10–20s, first merge 60–120s, first level 180–300s, run: several hours; start money 100

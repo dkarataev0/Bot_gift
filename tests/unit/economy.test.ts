@@ -44,9 +44,9 @@ describe('prices', () => {
     for (let t = 0; t < 14; t++) expect(fx.coinValue(t + 1)).toBeGreaterThan(2 * fx.coinValue(t));
   });
   it('prestige points need at least the divisor', () => {
-    expect(fx.prestigePointsFor(1e8)).toBe(0);
-    expect(fx.prestigePointsFor(1e9)).toBe(1);
-    expect(fx.prestigePointsFor(1e12)).toBeGreaterThan(5);
+    expect(fx.prestigePointsFor(BALANCE.prestigeDivisor / 10)).toBe(0);
+    expect(fx.prestigePointsFor(BALANCE.prestigeDivisor)).toBe(1);
+    expect(fx.prestigePointsFor(BALANCE.prestigeDivisor * 1e6)).toBeGreaterThan(5);
   });
   it('offline cap never exceeds 8 hours', () => {
     const s = createInitialState(0);

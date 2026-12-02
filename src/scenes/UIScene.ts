@@ -98,7 +98,7 @@ export class UIScene extends Phaser.Scene {
     if (logic.state.tutorial.done && logic.dailyAvailable) this.queueModal(() => M.dailyModal(this));
     if (!logic.state.tutorial.done) this.time.delayedCall(600, () => this.tutorial.start());
     this.refresh(true);
-    if (import.meta.env.MODE !== 'yandex') (window as any).__ui = this;
+    if (import.meta.env.MODE !== 'yandex') Object.assign(window as any, { __ui: this, __M: M });
   }
 
   // ------------------------------------------------------------------ HUD

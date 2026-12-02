@@ -49,7 +49,15 @@ async function start(): Promise<void> {
     scene: [BootScene, GameScene, UIScene],
   });
   (window as any).__game = import.meta.env.MODE !== 'yandex' ? game : undefined;
-  window.addEventListener('resize', () => game.scale.refresh());
+  // Keep the FIT canvas in sync with the container (browser resize, rotation, Yandex iframe, safe areas)
+  const refit = () => {
+    game.scale.getParentBounds();
+    game.scale.refresh();
+  };
+  window.addEventListener('resize', refit);
+  window.addEventListener('orientationchange', () => setTimeout(refit, 200));
+  const parent = document.getElementById('game');
+  if (parent && 'ResizeObserver' in window) new ResizeObserver(refit).observe(parent);
   // block page scroll / pull-to-refresh / pinch zoom
   document.addEventListener('touchmove', (e) => e.preventDefault(), { passive: false });
   document.addEventListener('gesturestart', (e) => e.preventDefault());

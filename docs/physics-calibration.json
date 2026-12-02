@@ -3,756 +3,756 @@
   "gen": 0,
   "coins": 2,
   "platforms": 1,
-  "hitsPerCoinSec": 0.608
+  "hitsPerCoinSec": 0.625
  },
  {
   "gen": 0,
   "coins": 2,
   "platforms": 2,
-  "hitsPerCoinSec": 0.775
- },
- {
-  "gen": 0,
-  "coins": 2,
-  "platforms": 4,
-  "hitsPerCoinSec": 0.842
- },
- {
-  "gen": 0,
-  "coins": 2,
-  "platforms": 6,
-  "hitsPerCoinSec": 0.933
- },
- {
-  "gen": 0,
-  "coins": 2,
-  "platforms": 9,
-  "hitsPerCoinSec": 1.058
- },
- {
-  "gen": 0,
-  "coins": 2,
-  "platforms": 13,
-  "hitsPerCoinSec": 1.108
- },
- {
-  "gen": 0,
-  "coins": 4,
-  "platforms": 1,
-  "hitsPerCoinSec": 0.467
- },
- {
-  "gen": 0,
-  "coins": 4,
-  "platforms": 2,
-  "hitsPerCoinSec": 0.596
- },
- {
-  "gen": 0,
-  "coins": 4,
-  "platforms": 4,
-  "hitsPerCoinSec": 0.763
- },
- {
-  "gen": 0,
-  "coins": 4,
-  "platforms": 6,
-  "hitsPerCoinSec": 0.829
- },
- {
-  "gen": 0,
-  "coins": 4,
-  "platforms": 9,
-  "hitsPerCoinSec": 0.821
- },
- {
-  "gen": 0,
-  "coins": 4,
-  "platforms": 13,
-  "hitsPerCoinSec": 0.913
- },
- {
-  "gen": 0,
-  "coins": 8,
-  "platforms": 1,
-  "hitsPerCoinSec": 0.373
- },
- {
-  "gen": 0,
-  "coins": 8,
-  "platforms": 2,
-  "hitsPerCoinSec": 0.483
- },
- {
-  "gen": 0,
-  "coins": 8,
-  "platforms": 4,
-  "hitsPerCoinSec": 0.644
- },
- {
-  "gen": 0,
-  "coins": 8,
-  "platforms": 6,
-  "hitsPerCoinSec": 0.69
- },
- {
-  "gen": 0,
-  "coins": 8,
-  "platforms": 9,
   "hitsPerCoinSec": 0.75
  },
  {
   "gen": 0,
-  "coins": 8,
-  "platforms": 13,
-  "hitsPerCoinSec": 0.852
- },
- {
-  "gen": 0,
-  "coins": 16,
-  "platforms": 1,
-  "hitsPerCoinSec": 0.2
- },
- {
-  "gen": 0,
-  "coins": 16,
-  "platforms": 2,
-  "hitsPerCoinSec": 0.297
- },
- {
-  "gen": 0,
-  "coins": 16,
-  "platforms": 4,
-  "hitsPerCoinSec": 0.479
- },
- {
-  "gen": 0,
-  "coins": 16,
-  "platforms": 6,
-  "hitsPerCoinSec": 0.507
- },
- {
-  "gen": 0,
-  "coins": 16,
-  "platforms": 9,
-  "hitsPerCoinSec": 0.718
- },
- {
-  "gen": 0,
-  "coins": 16,
-  "platforms": 13,
-  "hitsPerCoinSec": 0.781
- },
- {
-  "gen": 0,
-  "coins": 24,
-  "platforms": 1,
-  "hitsPerCoinSec": 0.126
- },
- {
-  "gen": 0,
-  "coins": 24,
-  "platforms": 2,
-  "hitsPerCoinSec": 0.199
- },
- {
-  "gen": 0,
-  "coins": 24,
-  "platforms": 4,
-  "hitsPerCoinSec": 0.327
- },
- {
-  "gen": 0,
-  "coins": 24,
-  "platforms": 6,
-  "hitsPerCoinSec": 0.34
- },
- {
-  "gen": 0,
-  "coins": 24,
-  "platforms": 9,
-  "hitsPerCoinSec": 0.51
- },
- {
-  "gen": 0,
-  "coins": 24,
-  "platforms": 13,
-  "hitsPerCoinSec": 0.661
- },
- {
-  "gen": 0,
-  "coins": 32,
-  "platforms": 1,
-  "hitsPerCoinSec": 0.095
- },
- {
-  "gen": 0,
-  "coins": 32,
-  "platforms": 2,
-  "hitsPerCoinSec": 0.154
- },
- {
-  "gen": 0,
-  "coins": 32,
-  "platforms": 4,
-  "hitsPerCoinSec": 0.238
- },
- {
-  "gen": 0,
-  "coins": 32,
-  "platforms": 6,
-  "hitsPerCoinSec": 0.257
- },
- {
-  "gen": 0,
-  "coins": 32,
-  "platforms": 9,
-  "hitsPerCoinSec": 0.381
- },
- {
-  "gen": 0,
-  "coins": 32,
-  "platforms": 13,
-  "hitsPerCoinSec": 0.51
- },
- {
-  "gen": 0,
-  "coins": 40,
-  "platforms": 1,
-  "hitsPerCoinSec": 0.071
- },
- {
-  "gen": 0,
-  "coins": 40,
-  "platforms": 2,
-  "hitsPerCoinSec": 0.12
- },
- {
-  "gen": 0,
-  "coins": 40,
-  "platforms": 4,
-  "hitsPerCoinSec": 0.195
- },
- {
-  "gen": 0,
-  "coins": 40,
-  "platforms": 6,
-  "hitsPerCoinSec": 0.2
- },
- {
-  "gen": 0,
-  "coins": 40,
-  "platforms": 9,
-  "hitsPerCoinSec": 0.305
- },
- {
-  "gen": 0,
-  "coins": 40,
-  "platforms": 13,
-  "hitsPerCoinSec": 0.414
- },
- {
-  "gen": 10,
-  "coins": 2,
-  "platforms": 1,
-  "hitsPerCoinSec": 0.608
- },
- {
-  "gen": 10,
-  "coins": 2,
-  "platforms": 2,
-  "hitsPerCoinSec": 0.833
- },
- {
-  "gen": 10,
   "coins": 2,
   "platforms": 4,
-  "hitsPerCoinSec": 0.883
+  "hitsPerCoinSec": 0.817
  },
  {
-  "gen": 10,
+  "gen": 0,
   "coins": 2,
   "platforms": 6,
-  "hitsPerCoinSec": 0.908
+  "hitsPerCoinSec": 0.9
  },
  {
-  "gen": 10,
+  "gen": 0,
   "coins": 2,
   "platforms": 9,
   "hitsPerCoinSec": 0.983
  },
  {
+  "gen": 0,
+  "coins": 2,
+  "platforms": 13,
+  "hitsPerCoinSec": 0.992
+ },
+ {
+  "gen": 0,
+  "coins": 4,
+  "platforms": 1,
+  "hitsPerCoinSec": 0.546
+ },
+ {
+  "gen": 0,
+  "coins": 4,
+  "platforms": 2,
+  "hitsPerCoinSec": 0.729
+ },
+ {
+  "gen": 0,
+  "coins": 4,
+  "platforms": 4,
+  "hitsPerCoinSec": 0.804
+ },
+ {
+  "gen": 0,
+  "coins": 4,
+  "platforms": 6,
+  "hitsPerCoinSec": 0.908
+ },
+ {
+  "gen": 0,
+  "coins": 4,
+  "platforms": 9,
+  "hitsPerCoinSec": 0.933
+ },
+ {
+  "gen": 0,
+  "coins": 4,
+  "platforms": 13,
+  "hitsPerCoinSec": 1.083
+ },
+ {
+  "gen": 0,
+  "coins": 8,
+  "platforms": 1,
+  "hitsPerCoinSec": 0.406
+ },
+ {
+  "gen": 0,
+  "coins": 8,
+  "platforms": 2,
+  "hitsPerCoinSec": 0.6
+ },
+ {
+  "gen": 0,
+  "coins": 8,
+  "platforms": 4,
+  "hitsPerCoinSec": 0.688
+ },
+ {
+  "gen": 0,
+  "coins": 8,
+  "platforms": 6,
+  "hitsPerCoinSec": 0.771
+ },
+ {
+  "gen": 0,
+  "coins": 8,
+  "platforms": 9,
+  "hitsPerCoinSec": 0.781
+ },
+ {
+  "gen": 0,
+  "coins": 8,
+  "platforms": 13,
+  "hitsPerCoinSec": 0.973
+ },
+ {
+  "gen": 0,
+  "coins": 16,
+  "platforms": 1,
+  "hitsPerCoinSec": 0.248
+ },
+ {
+  "gen": 0,
+  "coins": 16,
+  "platforms": 2,
+  "hitsPerCoinSec": 0.428
+ },
+ {
+  "gen": 0,
+  "coins": 16,
+  "platforms": 4,
+  "hitsPerCoinSec": 0.574
+ },
+ {
+  "gen": 0,
+  "coins": 16,
+  "platforms": 6,
+  "hitsPerCoinSec": 0.684
+ },
+ {
+  "gen": 0,
+  "coins": 16,
+  "platforms": 9,
+  "hitsPerCoinSec": 0.738
+ },
+ {
+  "gen": 0,
+  "coins": 16,
+  "platforms": 13,
+  "hitsPerCoinSec": 0.941
+ },
+ {
+  "gen": 0,
+  "coins": 24,
+  "platforms": 1,
+  "hitsPerCoinSec": 0.151
+ },
+ {
+  "gen": 0,
+  "coins": 24,
+  "platforms": 2,
+  "hitsPerCoinSec": 0.269
+ },
+ {
+  "gen": 0,
+  "coins": 24,
+  "platforms": 4,
+  "hitsPerCoinSec": 0.419
+ },
+ {
+  "gen": 0,
+  "coins": 24,
+  "platforms": 6,
+  "hitsPerCoinSec": 0.532
+ },
+ {
+  "gen": 0,
+  "coins": 24,
+  "platforms": 9,
+  "hitsPerCoinSec": 0.564
+ },
+ {
+  "gen": 0,
+  "coins": 24,
+  "platforms": 13,
+  "hitsPerCoinSec": 0.828
+ },
+ {
+  "gen": 0,
+  "coins": 32,
+  "platforms": 1,
+  "hitsPerCoinSec": 0.125
+ },
+ {
+  "gen": 0,
+  "coins": 32,
+  "platforms": 2,
+  "hitsPerCoinSec": 0.206
+ },
+ {
+  "gen": 0,
+  "coins": 32,
+  "platforms": 4,
+  "hitsPerCoinSec": 0.336
+ },
+ {
+  "gen": 0,
+  "coins": 32,
+  "platforms": 6,
+  "hitsPerCoinSec": 0.402
+ },
+ {
+  "gen": 0,
+  "coins": 32,
+  "platforms": 9,
+  "hitsPerCoinSec": 0.447
+ },
+ {
+  "gen": 0,
+  "coins": 32,
+  "platforms": 13,
+  "hitsPerCoinSec": 0.705
+ },
+ {
+  "gen": 0,
+  "coins": 40,
+  "platforms": 1,
+  "hitsPerCoinSec": 0.094
+ },
+ {
+  "gen": 0,
+  "coins": 40,
+  "platforms": 2,
+  "hitsPerCoinSec": 0.17
+ },
+ {
+  "gen": 0,
+  "coins": 40,
+  "platforms": 4,
+  "hitsPerCoinSec": 0.266
+ },
+ {
+  "gen": 0,
+  "coins": 40,
+  "platforms": 6,
+  "hitsPerCoinSec": 0.339
+ },
+ {
+  "gen": 0,
+  "coins": 40,
+  "platforms": 9,
+  "hitsPerCoinSec": 0.358
+ },
+ {
+  "gen": 0,
+  "coins": 40,
+  "platforms": 13,
+  "hitsPerCoinSec": 0.557
+ },
+ {
+  "gen": 10,
+  "coins": 2,
+  "platforms": 1,
+  "hitsPerCoinSec": 0.708
+ },
+ {
+  "gen": 10,
+  "coins": 2,
+  "platforms": 2,
+  "hitsPerCoinSec": 0.783
+ },
+ {
+  "gen": 10,
+  "coins": 2,
+  "platforms": 4,
+  "hitsPerCoinSec": 0.858
+ },
+ {
+  "gen": 10,
+  "coins": 2,
+  "platforms": 6,
+  "hitsPerCoinSec": 0.892
+ },
+ {
+  "gen": 10,
+  "coins": 2,
+  "platforms": 9,
+  "hitsPerCoinSec": 0.975
+ },
+ {
   "gen": 10,
   "coins": 2,
   "platforms": 13,
-  "hitsPerCoinSec": 0.892
+  "hitsPerCoinSec": 1.058
  },
  {
   "gen": 10,
   "coins": 4,
   "platforms": 1,
-  "hitsPerCoinSec": 0.483
+  "hitsPerCoinSec": 0.575
  },
  {
   "gen": 10,
   "coins": 4,
   "platforms": 2,
-  "hitsPerCoinSec": 0.608
- },
- {
-  "gen": 10,
-  "coins": 4,
-  "platforms": 4,
   "hitsPerCoinSec": 0.7
  },
  {
   "gen": 10,
   "coins": 4,
+  "platforms": 4,
+  "hitsPerCoinSec": 0.821
+ },
+ {
+  "gen": 10,
+  "coins": 4,
   "platforms": 6,
-  "hitsPerCoinSec": 0.883
+  "hitsPerCoinSec": 0.875
  },
  {
   "gen": 10,
   "coins": 4,
   "platforms": 9,
-  "hitsPerCoinSec": 0.829
+  "hitsPerCoinSec": 0.917
  },
  {
   "gen": 10,
   "coins": 4,
   "platforms": 13,
-  "hitsPerCoinSec": 0.929
+  "hitsPerCoinSec": 1.067
  },
  {
   "gen": 10,
   "coins": 8,
   "platforms": 1,
-  "hitsPerCoinSec": 0.385
+  "hitsPerCoinSec": 0.435
  },
  {
   "gen": 10,
   "coins": 8,
   "platforms": 2,
-  "hitsPerCoinSec": 0.538
+  "hitsPerCoinSec": 0.606
  },
  {
   "gen": 10,
   "coins": 8,
   "platforms": 4,
-  "hitsPerCoinSec": 0.64
+  "hitsPerCoinSec": 0.735
  },
  {
   "gen": 10,
   "coins": 8,
   "platforms": 6,
-  "hitsPerCoinSec": 0.721
+  "hitsPerCoinSec": 0.813
  },
  {
   "gen": 10,
   "coins": 8,
   "platforms": 9,
-  "hitsPerCoinSec": 0.748
+  "hitsPerCoinSec": 0.854
  },
  {
   "gen": 10,
   "coins": 8,
   "platforms": 13,
-  "hitsPerCoinSec": 0.871
+  "hitsPerCoinSec": 0.977
  },
  {
   "gen": 10,
   "coins": 16,
   "platforms": 1,
-  "hitsPerCoinSec": 0.25
+  "hitsPerCoinSec": 0.275
  },
  {
   "gen": 10,
   "coins": 16,
   "platforms": 2,
-  "hitsPerCoinSec": 0.373
+  "hitsPerCoinSec": 0.457
  },
  {
   "gen": 10,
   "coins": 16,
   "platforms": 4,
-  "hitsPerCoinSec": 0.494
+  "hitsPerCoinSec": 0.599
  },
  {
   "gen": 10,
   "coins": 16,
   "platforms": 6,
-  "hitsPerCoinSec": 0.569
+  "hitsPerCoinSec": 0.718
  },
  {
   "gen": 10,
   "coins": 16,
   "platforms": 9,
-  "hitsPerCoinSec": 0.771
+  "hitsPerCoinSec": 0.717
  },
  {
   "gen": 10,
   "coins": 16,
   "platforms": 13,
-  "hitsPerCoinSec": 0.763
+  "hitsPerCoinSec": 0.878
  },
  {
   "gen": 10,
   "coins": 24,
   "platforms": 1,
-  "hitsPerCoinSec": 0.174
+  "hitsPerCoinSec": 0.186
  },
  {
   "gen": 10,
   "coins": 24,
   "platforms": 2,
-  "hitsPerCoinSec": 0.251
+  "hitsPerCoinSec": 0.351
  },
  {
   "gen": 10,
   "coins": 24,
   "platforms": 4,
-  "hitsPerCoinSec": 0.405
+  "hitsPerCoinSec": 0.531
  },
  {
   "gen": 10,
   "coins": 24,
   "platforms": 6,
-  "hitsPerCoinSec": 0.423
+  "hitsPerCoinSec": 0.627
  },
  {
   "gen": 10,
   "coins": 24,
   "platforms": 9,
-  "hitsPerCoinSec": 0.776
+  "hitsPerCoinSec": 0.692
  },
  {
   "gen": 10,
   "coins": 24,
   "platforms": 13,
-  "hitsPerCoinSec": 0.641
+  "hitsPerCoinSec": 0.833
  },
  {
   "gen": 10,
   "coins": 32,
   "platforms": 1,
-  "hitsPerCoinSec": 0.144
+  "hitsPerCoinSec": 0.132
  },
  {
   "gen": 10,
   "coins": 32,
   "platforms": 2,
-  "hitsPerCoinSec": 0.193
+  "hitsPerCoinSec": 0.276
  },
  {
   "gen": 10,
   "coins": 32,
   "platforms": 4,
-  "hitsPerCoinSec": 0.291
+  "hitsPerCoinSec": 0.453
  },
  {
   "gen": 10,
   "coins": 32,
   "platforms": 6,
-  "hitsPerCoinSec": 0.315
+  "hitsPerCoinSec": 0.568
  },
  {
   "gen": 10,
   "coins": 32,
   "platforms": 9,
-  "hitsPerCoinSec": 0.579
+  "hitsPerCoinSec": 0.658
  },
  {
   "gen": 10,
   "coins": 32,
   "platforms": 13,
-  "hitsPerCoinSec": 0.487
+  "hitsPerCoinSec": 0.79
  },
  {
   "gen": 10,
   "coins": 40,
   "platforms": 1,
-  "hitsPerCoinSec": 0.103
+  "hitsPerCoinSec": 0.105
  },
  {
   "gen": 10,
   "coins": 40,
   "platforms": 2,
-  "hitsPerCoinSec": 0.154
+  "hitsPerCoinSec": 0.208
  },
  {
   "gen": 10,
   "coins": 40,
   "platforms": 4,
-  "hitsPerCoinSec": 0.24
+  "hitsPerCoinSec": 0.383
  },
  {
   "gen": 10,
   "coins": 40,
   "platforms": 6,
-  "hitsPerCoinSec": 0.256
+  "hitsPerCoinSec": 0.484
  },
  {
   "gen": 10,
   "coins": 40,
   "platforms": 9,
-  "hitsPerCoinSec": 0.478
+  "hitsPerCoinSec": 0.604
  },
  {
   "gen": 10,
   "coins": 40,
   "platforms": 13,
-  "hitsPerCoinSec": 0.385
+  "hitsPerCoinSec": 0.783
  },
  {
   "gen": 18,
   "coins": 2,
   "platforms": 1,
-  "hitsPerCoinSec": 0.633
+  "hitsPerCoinSec": 0.742
  },
  {
   "gen": 18,
   "coins": 2,
   "platforms": 2,
-  "hitsPerCoinSec": 0.65
+  "hitsPerCoinSec": 0.733
  },
  {
   "gen": 18,
   "coins": 2,
   "platforms": 4,
+  "hitsPerCoinSec": 0.867
+ },
+ {
+  "gen": 18,
+  "coins": 2,
+  "platforms": 6,
+  "hitsPerCoinSec": 0.95
+ },
+ {
+  "gen": 18,
+  "coins": 2,
+  "platforms": 9,
   "hitsPerCoinSec": 0.967
  },
  {
   "gen": 18,
   "coins": 2,
-  "platforms": 6,
-  "hitsPerCoinSec": 1.033
- },
- {
-  "gen": 18,
-  "coins": 2,
-  "platforms": 9,
-  "hitsPerCoinSec": 1.008
- },
- {
-  "gen": 18,
-  "coins": 2,
   "platforms": 13,
-  "hitsPerCoinSec": 1.092
+  "hitsPerCoinSec": 1.05
  },
  {
   "gen": 18,
   "coins": 4,
   "platforms": 1,
-  "hitsPerCoinSec": 0.467
+  "hitsPerCoinSec": 0.6
  },
  {
   "gen": 18,
   "coins": 4,
   "platforms": 2,
-  "hitsPerCoinSec": 0.571
- },
- {
-  "gen": 18,
-  "coins": 4,
-  "platforms": 4,
-  "hitsPerCoinSec": 0.8
- },
- {
-  "gen": 18,
-  "coins": 4,
-  "platforms": 6,
-  "hitsPerCoinSec": 0.817
- },
- {
-  "gen": 18,
-  "coins": 4,
-  "platforms": 9,
-  "hitsPerCoinSec": 0.892
- },
- {
-  "gen": 18,
-  "coins": 4,
-  "platforms": 13,
-  "hitsPerCoinSec": 0.958
- },
- {
-  "gen": 18,
-  "coins": 8,
-  "platforms": 1,
-  "hitsPerCoinSec": 0.377
- },
- {
-  "gen": 18,
-  "coins": 8,
-  "platforms": 2,
-  "hitsPerCoinSec": 0.538
- },
- {
-  "gen": 18,
-  "coins": 8,
-  "platforms": 4,
-  "hitsPerCoinSec": 0.679
- },
- {
-  "gen": 18,
-  "coins": 8,
-  "platforms": 6,
-  "hitsPerCoinSec": 0.7
- },
- {
-  "gen": 18,
-  "coins": 8,
-  "platforms": 9,
   "hitsPerCoinSec": 0.738
  },
  {
   "gen": 18,
+  "coins": 4,
+  "platforms": 4,
+  "hitsPerCoinSec": 0.838
+ },
+ {
+  "gen": 18,
+  "coins": 4,
+  "platforms": 6,
+  "hitsPerCoinSec": 0.896
+ },
+ {
+  "gen": 18,
+  "coins": 4,
+  "platforms": 9,
+  "hitsPerCoinSec": 0.9
+ },
+ {
+  "gen": 18,
+  "coins": 4,
+  "platforms": 13,
+  "hitsPerCoinSec": 1.071
+ },
+ {
+  "gen": 18,
+  "coins": 8,
+  "platforms": 1,
+  "hitsPerCoinSec": 0.406
+ },
+ {
+  "gen": 18,
+  "coins": 8,
+  "platforms": 2,
+  "hitsPerCoinSec": 0.64
+ },
+ {
+  "gen": 18,
+  "coins": 8,
+  "platforms": 4,
+  "hitsPerCoinSec": 0.733
+ },
+ {
+  "gen": 18,
+  "coins": 8,
+  "platforms": 6,
+  "hitsPerCoinSec": 0.819
+ },
+ {
+  "gen": 18,
+  "coins": 8,
+  "platforms": 9,
+  "hitsPerCoinSec": 0.877
+ },
+ {
+  "gen": 18,
   "coins": 8,
   "platforms": 13,
-  "hitsPerCoinSec": 0.858
+  "hitsPerCoinSec": 0.967
  },
  {
   "gen": 18,
   "coins": 16,
   "platforms": 1,
-  "hitsPerCoinSec": 0.295
+  "hitsPerCoinSec": 0.258
  },
  {
   "gen": 18,
   "coins": 16,
   "platforms": 2,
-  "hitsPerCoinSec": 0.4
- },
- {
-  "gen": 18,
-  "coins": 16,
-  "platforms": 4,
-  "hitsPerCoinSec": 0.488
- },
- {
-  "gen": 18,
-  "coins": 16,
-  "platforms": 6,
-  "hitsPerCoinSec": 0.566
- },
- {
-  "gen": 18,
-  "coins": 16,
-  "platforms": 9,
-  "hitsPerCoinSec": 0.809
- },
- {
-  "gen": 18,
-  "coins": 16,
-  "platforms": 13,
-  "hitsPerCoinSec": 0.761
- },
- {
-  "gen": 18,
-  "coins": 24,
-  "platforms": 1,
-  "hitsPerCoinSec": 0.226
- },
- {
-  "gen": 18,
-  "coins": 24,
-  "platforms": 2,
-  "hitsPerCoinSec": 0.31
- },
- {
-  "gen": 18,
-  "coins": 24,
-  "platforms": 4,
-  "hitsPerCoinSec": 0.386
- },
- {
-  "gen": 18,
-  "coins": 24,
-  "platforms": 6,
   "hitsPerCoinSec": 0.444
  },
  {
   "gen": 18,
+  "coins": 16,
+  "platforms": 4,
+  "hitsPerCoinSec": 0.605
+ },
+ {
+  "gen": 18,
+  "coins": 16,
+  "platforms": 6,
+  "hitsPerCoinSec": 0.708
+ },
+ {
+  "gen": 18,
+  "coins": 16,
+  "platforms": 9,
+  "hitsPerCoinSec": 0.741
+ },
+ {
+  "gen": 18,
+  "coins": 16,
+  "platforms": 13,
+  "hitsPerCoinSec": 0.848
+ },
+ {
+  "gen": 18,
+  "coins": 24,
+  "platforms": 1,
+  "hitsPerCoinSec": 0.191
+ },
+ {
+  "gen": 18,
+  "coins": 24,
+  "platforms": 2,
+  "hitsPerCoinSec": 0.357
+ },
+ {
+  "gen": 18,
+  "coins": 24,
+  "platforms": 4,
+  "hitsPerCoinSec": 0.56
+ },
+ {
+  "gen": 18,
+  "coins": 24,
+  "platforms": 6,
+  "hitsPerCoinSec": 0.63
+ },
+ {
+  "gen": 18,
   "coins": 24,
   "platforms": 9,
-  "hitsPerCoinSec": 0.806
+  "hitsPerCoinSec": 0.714
  },
  {
   "gen": 18,
   "coins": 24,
   "platforms": 13,
-  "hitsPerCoinSec": 0.657
+  "hitsPerCoinSec": 0.859
  },
  {
   "gen": 18,
   "coins": 32,
   "platforms": 1,
-  "hitsPerCoinSec": 0.17
+  "hitsPerCoinSec": 0.147
  },
  {
   "gen": 18,
   "coins": 32,
   "platforms": 2,
-  "hitsPerCoinSec": 0.241
+  "hitsPerCoinSec": 0.298
  },
  {
   "gen": 18,
   "coins": 32,
   "platforms": 4,
-  "hitsPerCoinSec": 0.323
+  "hitsPerCoinSec": 0.497
  },
  {
   "gen": 18,
   "coins": 32,
   "platforms": 6,
-  "hitsPerCoinSec": 0.375
+  "hitsPerCoinSec": 0.584
  },
  {
   "gen": 18,
   "coins": 32,
   "platforms": 9,
-  "hitsPerCoinSec": 0.764
+  "hitsPerCoinSec": 0.681
  },
  {
   "gen": 18,
   "coins": 32,
   "platforms": 13,
-  "hitsPerCoinSec": 0.498
+  "hitsPerCoinSec": 0.81
  },
  {
   "gen": 18,
   "coins": 40,
   "platforms": 1,
-  "hitsPerCoinSec": 0.128
+  "hitsPerCoinSec": 0.119
  },
  {
   "gen": 18,
   "coins": 40,
   "platforms": 2,
-  "hitsPerCoinSec": 0.201
+  "hitsPerCoinSec": 0.26
  },
  {
   "gen": 18,
   "coins": 40,
   "platforms": 4,
-  "hitsPerCoinSec": 0.245
+  "hitsPerCoinSec": 0.426
  },
  {
   "gen": 18,
   "coins": 40,
   "platforms": 6,
-  "hitsPerCoinSec": 0.289
+  "hitsPerCoinSec": 0.525
  },
  {
   "gen": 18,
   "coins": 40,
   "platforms": 9,
-  "hitsPerCoinSec": 0.626
+  "hitsPerCoinSec": 0.642
  },
  {
   "gen": 18,
   "coins": 40,
   "platforms": 13,
-  "hitsPerCoinSec": 0.362
+  "hitsPerCoinSec": 0.793
  }
 ]

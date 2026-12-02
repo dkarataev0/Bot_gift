@@ -63,6 +63,7 @@ export class GameScene extends Phaser.Scene {
   private virtualId = -1;
   /** Diagnostics for tests / calibration. */
   dbg = { collected: 0, stuck: 0, escaped: 0, nudges: 0, spawned: 0 };
+  stuckLog: [number, number][] = [];
 
   // scenery
   private scenery: Phaser.GameObjects.GameObject[] = [];
@@ -177,7 +178,7 @@ export class GameScene extends Phaser.Scene {
       const w = add(this.add.tileSprite(x, FIELD.top + wallH / 2, 12, wallH / PX, key, 'wall').setScale(PX).setDepth(DEPTH.wall));
       this.walls.push(w);
     }
-    const wallOpts = { isStatic: true, restitution: 0.4, friction: 0, label: 'wall', collisionFilter: { category: CAT.WALL, mask: CAT.COIN } };
+    const wallOpts = { isStatic: true, restitution: 0.4, friction: 0, frictionStatic: 0, label: 'wall', collisionFilter: { category: CAT.WALL, mask: CAT.COIN } };
     this.staticBodies.push(
       this.matter.add.rectangle(FIELD.left - 40, FIELD.top + wallH / 2, 80, wallH + 400, wallOpts),
       this.matter.add.rectangle(FIELD.right + 40, FIELD.top + wallH / 2, 80, wallH + 400, wallOpts),
@@ -321,12 +322,13 @@ export class GameScene extends Phaser.Scene {
         shape: { type: 'circle', radius: PHYS.coinRadius },
         restitution: PHYS.coinRestitution,
         friction: PHYS.coinFriction,
+        frictionStatic: PHYS.coinFrictionStatic,
         frictionAir: PHYS.coinFrictionAir,
         density: PHYS.coinDensity,
         label: 'coin',
         collisionFilter: { category: CAT.COIN, mask: CAT.COIN | CAT.WALL | CAT.PLATFORM | CAT.BUMPER, group: 0 },
       });
-      img.setScale(PX).setDepth(DEPTH.coin);
+      img.setDepth(DEPTH.coin);
       img.setInteractive({ useHandCursor: true });
       img.on('pointerdown', () => this.onCoinTap(img!));
     }
@@ -344,7 +346,7 @@ export class GameScene extends Phaser.Scene {
     this.bodyToCoin.delete((v.img.body as MatterJS.BodyType).id);
     if (v.active) this.matter.world.remove(v.img.body as MatterJS.BodyType);
     v.active = false;
-    v.img.setVisible(false).setActive(false).setAlpha(1).setScale(PX);
+    v.img.setVisible(false).setActive(false).setAlpha(1);
     v.img.setCollidesWith(CAT.COIN | CAT.WALL | CAT.PLATFORM | CAT.BUMPER);
     v.img.setIgnoreGravity(false);
     this.tweens.killTweensOf(v.img);
@@ -360,7 +362,7 @@ export class GameScene extends Phaser.Scene {
     v.stuckWindows = 0;
     v.lastX = x;
     v.lastY = y;
-    v.img.setVisible(true).setAlpha(1).setScale(PX);
+    v.img.setVisible(true).setAlpha(1);
     v.img.setPosition(x, y);
     // random direction within +-spread of straight down
     const a = ((Math.random() * 2 - 1) * PHYS.spawnSpreadDeg * Math.PI) / 180;
@@ -520,8 +522,6 @@ export class GameScene extends Phaser.Scene {
     const nv = this.makeCoinView(e.coin);
     this.coins.set(e.coin.id, nv);
     this.spawn(nv, spot.x, spot.y, (Math.random() - 0.5) * 2, -3);
-    nv.img.setScale(PX * 1.8);
-    this.tweens.add({ targets: nv.img, scale: PX, duration: 260, ease: 'Back.out' });
     const tier = COIN_TIERS[e.coin.tier];
     // flash + particles
     const flash = this.add.image(spot.x, spot.y, 'main', 'fx_glow').setScale(1).setTint(tier.glow).setDepth(DEPTH.fx).setBlendMode(Phaser.BlendModes.ADD);
@@ -566,6 +566,7 @@ export class GameScene extends Phaser.Scene {
       angle: ang,
       restitution: Math.min(0.98, type.restitution + bounceBonus(app.logic.state)),
       friction: 0.01,
+      frictionStatic: 0,
       label: 'platform',
       collisionFilter: { category: CAT.PLATFORM, mask: CAT.COIN },
     });
@@ -873,6 +874,7 @@ export class GameScene extends Phaser.Scene {
         v.stuckWindows = moved < PHYS.stuckDistance ? v.stuckWindows + 1 : 0;
         if (v.stuckWindows >= PHYS.recycleWindows) {
           this.dbg.stuck++;
+          if (this.stuckLog.length < 200) this.stuckLog.push([Math.round(x), Math.round(y)]);
           this.collect(v, false);
           continue;
         }
